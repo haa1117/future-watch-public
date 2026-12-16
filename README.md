@@ -4,7 +4,7 @@
 
 **The company website of a small multi-platform app studio: a product catalogue for 16 apps across Android, Android TV, iOS and Apple TV, per-app privacy policies, a contact form, and a private admin area that edits the catalogue without a redeploy.**
 
-### [Live website: futurewatch.co](https://futurewatch.co)
+### [Website: futurewatch.co](https://futurewatch.co)
 
 React 18 · TypeScript · Vite · Tailwind CSS · Netlify Edge Functions · Cloudflare R2
 
@@ -32,7 +32,7 @@ React 18 · TypeScript · Vite · Tailwind CSS · Netlify Edge Functions · Clou
 | | |
 |---|---|
 | **What it is** | Marketing and catalogue site for Future Watch, a studio that ships apps for phones, TVs and tablets |
-| **Live site** | [futurewatch.co](https://futurewatch.co) (online and serving HTTP 200 when this write-up was prepared) |
+| **Website** | [futurewatch.co](https://futurewatch.co) |
 | **Public pages** | Home, Products, About, Careers, Contact, site Privacy, Terms, per-app privacy policies, 404 |
 | **Catalogue** | 16 apps, filterable by Android TV, Android, iOS and Apple TV, each with store badges and a privacy link |
 | **Contact** | Form with required fields that sends through a hosted email service from the browser |
